@@ -18,10 +18,6 @@ description: |
 -->
 
 ### Main papers
-- Knaap, Elijah, Sergio J. Rey, Renan X. Cortes, Martin Fleischmann, James D. Gaboardi, and Daniel Arribas-Bel (2026). "tobler: Spatial interpolation and areal analysis for Python." *Journal of Open Source Software*, 11(128), 11384. url: https://doi.org/10.21105/joss.11384. doi: 10.21105/joss.11384
-
-- Cortes, Renan X., Elijah Knaap, and Sergio J. Rey (2026). "segregation: Segregation Analysis, Inference, and Decomposition in Python." *Journal of Open Source Software*, 11(125), 11126. url: https://doi.org/10.21105/joss.11126. doi: 10.21105/joss.11126
-
 - Cortes, Renan Xavier, Adelar Fochezatto, and Paulo de Andrade Jacinto. "Daylight Saving Time and Homicides: Light Effect in Crimes of a Brazilian State." *Análise Econômica (UFRGS)* 39.79 (2021). url: https://seer.ufrgs.br/AnaliseEconomica/article/view/80052/63415
 
 - Sergio J. Rey, Luc Anselin, Pedro Amaral, Dani Arribas-Bel, Renan Xavier Cortes, James David Gaboardi, Wei Kang, Elijah Knaap, Ziqi Li, Stefanie Lumnitz, Taylor M. Oshan, Hu Shao, Levi John Wolf (2021). "The PySAL Ecosystem: Philosophy and Implementation." *Geographical Analysis.*. URL: https://onlinelibrary.wiley.com/doi/abs/10.1111/gean.12276
