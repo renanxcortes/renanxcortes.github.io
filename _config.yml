@@ -23,18 +23,22 @@ gems:
 #   3rd Party Settings    #
 # ----------------------- #
 
+# Google Analytics 4 Measurement ID (e.g. G-XXXXXXXXXX).
+# Leave empty to disable tracking. Only loads on the production build.
+google_analytics: G-GTX9JCFWQ7
+
 social:
   - icon: github
     title: github
     url: https://github.com/renanxcortes
-  - icon: envelope-o
-    title: email
-    url: mailto:renanxcortes@gmail.com
   - icon: linkedin
     title: linkedin
     url: www.linkedin.com/in/📈-renan-xavier-cortes-a3583a33
+  - icon: envelope-o
+    title: email
+    url: mailto:renanxcortes@gmail.com
   - icon: graduation-cap
-    title: materiais
+    title: teaching (PT-BR)
     url: https://renanxcortes.github.io/teaching/
 #  - icon: file-pdf-o
 #    title: CV
